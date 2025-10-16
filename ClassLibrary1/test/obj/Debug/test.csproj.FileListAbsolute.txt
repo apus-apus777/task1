@@ -1,0 +1,7 @@
+c:\users\apusapus\documents\visual studio 2013\Projects\ClassLibrary1\test\bin\Debug\test.dll
+c:\users\apusapus\documents\visual studio 2013\Projects\ClassLibrary1\test\bin\Debug\test.pdb
+c:\users\apusapus\documents\visual studio 2013\Projects\ClassLibrary1\test\bin\Debug\ClassLibrary1.dll
+c:\users\apusapus\documents\visual studio 2013\Projects\ClassLibrary1\test\bin\Debug\ClassLibrary1.pdb
+c:\users\apusapus\documents\visual studio 2013\Projects\ClassLibrary1\test\obj\Debug\test.csprojResolveAssemblyReference.cache
+c:\users\apusapus\documents\visual studio 2013\Projects\ClassLibrary1\test\obj\Debug\test.dll
+c:\users\apusapus\documents\visual studio 2013\Projects\ClassLibrary1\test\obj\Debug\test.pdb
